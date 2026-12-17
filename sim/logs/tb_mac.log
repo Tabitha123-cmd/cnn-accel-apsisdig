@@ -1,0 +1,8 @@
+# vsim -onfinish stop -l sim/logs/tb_mac.log -work sim/work tb_mac 
+# Start time: 15:16:48 on Dec 17,2026
+# Loading sim/work.tb_mac
+# Loading sim/work.mac_unit
+# PASS: tb_mac
+# ** Note: $finish    : tb/tb_mac.v(67)
+#    Time: 131 ns  Iteration: 0  Instance: /tb_mac
+# Break in Module tb_mac at tb/tb_mac.v line 67

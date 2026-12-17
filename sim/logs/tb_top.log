@@ -1,0 +1,38 @@
+# End time: 15:18:11 on Dec 17,2026, Elapsed time: 0:01:03
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -l sim/logs/tb_top.log -work sim/work tb_top 
+# Start time: 15:18:11 on Dec 17,2026
+# Loading sim/work.tb_top
+# Loading sim/work.cnn_top
+# Loading sim/work.uart_rx
+# Loading sim/work.uart_tx
+# Loading sim/work.ram_sp
+# Loading sim/work.rom_w
+# Loading sim/work.mac_unit
+# Loading sim/work.requant
+# Loading sim/work.argmax
+# Loading sim/work.ctrl_fsm
+# PASS [TV   0]: class=9 (cycles incl UART TX = 72741)
+# PASS [TV   1]: class=8 (cycles incl UART TX = 72741)
+# PASS [TV   2]: class=7 (cycles incl UART TX = 72741)
+# PASS [TV 110]: class=1 (cycles incl UART TX = 72741)
+# PASS [TV 111]: class=0 (cycles incl UART TX = 72741)
+# PASS [TV 112]: class=8 (cycles incl UART TX = 72741)
+# ==========================================
+# ALL PASS: 113 / 113 test vectors bit-identical!
+# ==========================================
+# ** Note: $finish    : tb/tb_top.v(203)
+#    Time: 235359050 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at tb/tb_top.v line 203
+# End time: 15:19:32 on Dec 17,2026, Elapsed time: 0:01:21
+# Errors: 0, Warnings: 0
+vsim -voptargs=+acc work.tb_core
+# vsim -voptargs="+acc" work.tb_core 
+# Start time: 19:37:43 on Dec 17,2026
+# Loading work.tb_core
+# Loading work.ram_sp
+# Loading work.rom_w
+# Loading work.mac_unit
+# Loading work.requant
+# Loading work.argmax
+# Loading work.ctrl_fsm

@@ -1,0 +1,17 @@
+{
+  "DESIGN_NAME": "cnn_top",
+  "VERILOG_FILES": [
+    "dir::../rtl/*.v",
+    "dir::../export/weights_rom.v"
+  ],
+  "VERILOG_INCLUDE_DIRS": [
+    "dir::../export"
+  ],
+  "VERILOG_DEFINES": [
+    "ASIC"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_CORE_UTIL": 35,
+  "PL_TARGET_DENSITY_PCT": 45
+}

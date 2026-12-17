@@ -1,0 +1,10 @@
+# End time: 15:16:54 on Dec 17,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -l sim/logs/tb_argmax.log -work sim/work tb_argmax 
+# Start time: 15:16:54 on Dec 17,2026
+# Loading sim/work.tb_argmax
+# Loading sim/work.argmax
+# PASS: tb_argmax
+# ** Note: $finish    : tb/tb_argmax.v(81)
+#    Time: 560 ns  Iteration: 1  Instance: /tb_argmax
+# Break in Module tb_argmax at tb/tb_argmax.v line 81

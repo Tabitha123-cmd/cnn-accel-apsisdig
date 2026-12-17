@@ -1,0 +1,11 @@
+asic/runs/
+.pdk/
+.tmp/
+.venv/
+.venv_linux/
+*.wlf
+transcript
+fpga/output_files/
+fpga/db/
+fpga/incremental_db/
+__pycache__/

@@ -1,0 +1,11 @@
+# End time: 15:16:57 on Dec 17,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -l sim/logs/tb_uart.log -work sim/work tb_uart 
+# Start time: 15:16:57 on Dec 17,2026
+# Loading sim/work.tb_uart
+# Loading sim/work.uart_tx
+# Loading sim/work.uart_rx
+# PASS: tb_uart
+# ** Note: $finish    : tb/tb_uart.v(73)
+#    Time: 3670 ns  Iteration: 1  Instance: /tb_uart
+# Break in Module tb_uart at tb/tb_uart.v line 73

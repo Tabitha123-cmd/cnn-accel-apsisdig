@@ -1,0 +1,10 @@
+# End time: 15:16:52 on Dec 17,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -l sim/logs/tb_requant.log -work sim/work tb_requant 
+# Start time: 15:16:52 on Dec 17,2026
+# Loading sim/work.tb_requant
+# Loading sim/work.requant
+# PASS: tb_requant
+# ** Note: $finish    : tb/tb_requant.v(68)
+#    Time: 240 ns  Iteration: 1  Instance: /tb_requant
+# Break in Module tb_requant at tb/tb_requant.v line 68

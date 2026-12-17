@@ -1,0 +1,15 @@
+# End time: 15:17:04 on Dec 17,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -l sim/logs/tb_layer2.log -work sim/work tb_layer2 
+# Start time: 15:17:04 on Dec 17,2026
+# Loading sim/work.tb_layer2
+# Loading sim/work.ram_sp
+# Loading sim/work.rom_w
+# Loading sim/work.mac_unit
+# Loading sim/work.requant
+# Loading sim/work.argmax
+# Loading sim/work.ctrl_fsm
+# PASS: tb_layer2 (200 bytes exact match)
+# ** Note: $finish    : tb/tb_layer2.v(139)
+#    Time: 1428950 ns  Iteration: 1  Instance: /tb_layer2
+# Break in Module tb_layer2 at tb/tb_layer2.v line 139

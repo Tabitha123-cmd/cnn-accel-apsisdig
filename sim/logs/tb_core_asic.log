@@ -1,0 +1,23 @@
+# vsim -c -onfinish stop -l sim/logs/tb_core_asic.log -work sim/work_asic tb_core -do "run -all; quit -f" 
+# Start time: 15:02:16 on Dec 17,2026
+# Loading sim/work_asic.tb_core
+# Loading sim/work_asic.ram_sp
+# Loading sim/work_asic.rom_w
+# Loading sim/work_asic.weights_rom
+# Loading sim/work_asic.mac_unit
+# Loading sim/work_asic.requant
+# Loading sim/work_asic.argmax
+# Loading sim/work_asic.ctrl_fsm
+# run -all
+# INFO [tb_core TV   0]: class=9, infer_cycles=72698
+# INFO [tb_core TV 112]: class=8, infer_cycles=72698
+# ==========================================
+# ALL PASS: tb_core verified 113 / 113 vectors!
+# ==========================================
+# ** Note: $finish    : tb/tb_core.v(198)
+#    Time: 166071670 ns  Iteration: 2  Instance: /tb_core
+# Break in Module tb_core at tb/tb_core.v line 198
+# Stopped at tb/tb_core.v line 198
+#  quit -f
+# End time: 15:03:09 on Dec 17,2026, Elapsed time: 0:00:53
+# Errors: 0, Warnings: 0

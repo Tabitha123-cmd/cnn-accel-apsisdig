@@ -1,0 +1,19 @@
+# End time: 15:17:08 on Dec 17,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -l sim/logs/tb_core.log -work sim/work tb_core 
+# Start time: 15:17:08 on Dec 17,2026
+# Loading sim/work.tb_core
+# Loading sim/work.ram_sp
+# Loading sim/work.rom_w
+# Loading sim/work.mac_unit
+# Loading sim/work.requant
+# Loading sim/work.argmax
+# Loading sim/work.ctrl_fsm
+# INFO [tb_core TV   0]: class=9, infer_cycles=72698
+# INFO [tb_core TV 112]: class=8, infer_cycles=72698
+# ==========================================
+# ALL PASS: tb_core verified 113 / 113 vectors!
+# ==========================================
+# ** Note: $finish    : tb/tb_core.v(198)
+#    Time: 166071670 ns  Iteration: 2  Instance: /tb_core
+# Break in Module tb_core at tb/tb_core.v line 198
